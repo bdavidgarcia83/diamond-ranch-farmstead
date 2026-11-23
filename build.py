@@ -458,6 +458,7 @@ NAV = [
     ("/ranch-life/", "Ranch life"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
+    ("https://shop.diamondranchfarmstead.com", "Shop"),
 ]
 
 
@@ -482,7 +483,7 @@ def layout(meta, body):
     title = meta["title"] if path == "/" else f'{meta["title"]} | {SITE["name"]}'
     current = ' aria-current="page"'
     nav = "".join(
-        f'<li><a href="{url(p)}"{current if p == meta.get("section", path) else ""}>{label}</a></li>'
+        f'<li><a href="{p if p.startswith("http") else url(p)}"{current if p == meta.get("section", path) else ""}>{label}</a></li>'
         for p, label in NAV)
     robots = '<meta name="robots" content="noindex">' if SITE.get("preview") else ""
     banner = ('<div class="preview-banner">Preview of the new site. Not live yet.</div>'
@@ -565,6 +566,7 @@ def layout(meta, body):
       <li><a href="{esc(SITE["links"]["facebook"])}">Facebook</a></li>
       <li><a href="{esc(SITE["links"]["instagram"])}">Instagram</a></li>
       <li><a href="{esc(SITE["links"]["youtube"])}">YouTube</a></li>
+      <li><a href="{esc(SITE["links"]["shop"])}">Ranch shop</a></li>
       <li><a href="{url("/gampr-guide/")}">Gampr guide</a></li>
       <li><a href="{esc(SITE["links"]["agca"])}">AGCA breeder profile</a></li>
       <li><a href="{url("/terms-conditions/")}">Sales terms</a></li>

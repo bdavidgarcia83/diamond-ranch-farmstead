@@ -15,3 +15,4 @@
 - Momma Kitty page (/ranch-life/momma-kitty/, linked from Ranch life's barn cats section): tabby barn cat, professional mouser, retired from litters; comical tone approved by owners. Photos: top = Dozer, headbump = Moxie (10 mo, Riley x Dozer first litter), nap = Dozer, video = Toros.
 - Ranch life page (/ranch-life/, in nav): guardians (Nilla, crossbred LGD, spayed), pets, horses and barn_cats in animals.json; photos and personality text still to come from the owners.
 - Commit as small, plainly described changes; push to `main` publishes.
+- Merch shop: Fourthwall at shop.diamondranchfarmstead.com (DNS records under `shop` in GoDaddy, verified 2026-11-22). Linked as "Shop" in the nav, in the footer and in schema sameAs via links.shop. Don't list specific products or prices on the site unless the owners confirm them.
