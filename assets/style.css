@@ -376,3 +376,11 @@ mark.todo { background: #f3dfb6; color: var(--ink); padding: 0 0.2em; }
 .evidence img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px; display: block; }
 .evidence figcaption { margin-top: 0.4rem; font-size: 0.95rem; color: var(--muted); }
 @media (max-width: 44rem) { .evidence { grid-template-columns: 1fr; } }
+.table-wrap { overflow-x: auto; }
+.compare-table { max-width: none; }
+.compare-table td:last-child { white-space: normal; font-weight: 400; }
+.compare-table th[scope="row"] { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); white-space: nowrap; }
+.compare-table td { min-width: 9rem; }
+.note { font-size: 0.9rem; color: var(--muted); }
+.swipe { display: none; }
+@media (max-width: 44rem) { .swipe { display: block; } }
