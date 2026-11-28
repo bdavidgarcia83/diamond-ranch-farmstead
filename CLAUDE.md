@@ -16,3 +16,4 @@
 - Ranch life page (/ranch-life/, in nav): guardians (Nilla, crossbred LGD, spayed), pets, horses and barn_cats in animals.json; photos and personality text still to come from the owners.
 - Commit as small, plainly described changes; push to `main` publishes.
 - Merch shop: Fourthwall at shop.diamondranchfarmstead.com (DNS records under `shop` in GoDaddy, verified 2026-11-22). Linked as "Shop" in the nav, in the footer and in schema sameAs via links.shop. Don't list specific products or prices on the site unless the owners confirm them.
+- Gampr marketing: problem-first copy (predators) balanced with family guardian, gentle with kids. Market is U.S.-wide plus Canada inquiries; dogs placed in WV, GA, CO, TX, AZ (owners, 2026-11-28). Out-of-state buyers book their own pet ground transport from Hereford; no flying. Canada import rules not yet checked, so don't promise Canadian delivery details. Predator-loss stories and buyer quotes only when owners supply them.
