@@ -9,7 +9,7 @@
       "born": "2023-02-09",
       "reg": "020923-04",
       "bred_by": "Judy Simmons",
-      "summary": "Dozer is the dominant male in our pack, never aggressive, and a big puppy at heart. He's OFA CHIC certified and Embark tested, and he's the sire of our litter with Riley, due January 14–15, 2027 with Riley.",
+      "summary": "Dozer is the dominant male in our pack, never aggressive, and a big puppy at heart. He's OFA CHIC certified and Embark tested, and he's the sire of our litter with Riley, due January 14–15, 2027.",
       "health": "OFA CHIC certified · Embark tested",
       "embark": "https://my.embarkvet.com/dog/dozer1054",
       "ofa": "https://ofa.org/advanced-search/?appnum=2606898",
@@ -499,6 +499,19 @@
           "date": "2026-11-12",
           "title": "Riley bred to Dozer",
           "text": "Riley was bred to Dozer on November 12. Puppies are due January 14–15, 2027. This is a repeat of the pairing that produced Riley's first litter."
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Riley is showing signs of pregnancy",
+          "text": "Riley is starting to slow down on her guarding duties and showing signs of pregnancy. She's sleeping a lot, sunbathing in the Arizona sun every day, and enjoying the indoors more during cold nights.",
+          "photos": [
+            {
+              "photo": "riley-2026-12-29.webp",
+              "alt": "Riley sitting on red dirt in the Arizona sun, December 2026",
+              "width": 1200,
+              "height": 900
+            }
+          ]
         }
       ]
     }
