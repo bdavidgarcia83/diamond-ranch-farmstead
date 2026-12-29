@@ -599,8 +599,13 @@ def litter_page(plan):
     for u in ups:
         dt = date.fromisoformat(u["date"])
         nice = dt.strftime("%B %-d, %Y")
-        photos = "".join(f'<li><img src="{url("/assets/img/" + ph["photo"])}" alt="{esc(ph.get("alt",""))}" loading="lazy"></li>'
-                         for ph in u.get("photos", []))
+        photo_items = []
+        for ph in u.get("photos", []):
+            dims = ""
+            if ph.get("width") and ph.get("height"):
+                dims = f' width="{int(ph["width"])}" height="{int(ph["height"])}"'
+            photo_items.append(f'<li><img src="{url("/assets/img/" + ph["photo"])}" alt="{esc(ph.get("alt",""))}" loading="lazy"{dims}></li>')
+        photos = "".join(photo_items)
         photos = f'<ul class="gallery">{photos}</ul>' if photos else ""
         items.append(f'<li><time datetime="{u["date"]}">{nice}</time><h3>{esc(u["title"])}</h3>'
                      f'<p>{esc(u["text"])}</p>{photos}{render_videos(u.get("videos"))}</li>')

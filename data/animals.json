@@ -503,7 +503,15 @@
         {
           "date": "2026-12-29",
           "title": "Riley is showing signs of pregnancy",
-          "text": "Riley is starting to slow down on her guarding duties and showing signs of pregnancy. She's sleeping a lot, sunbathing in the Arizona sun every day, and enjoying the indoors more during cold nights."
+          "text": "Riley is starting to slow down on her guarding duties and showing signs of pregnancy. She's sleeping a lot, sunbathing in the Arizona sun every day, and enjoying the indoors more during cold nights.",
+          "photos": [
+            {
+              "photo": "riley-2026-12-29.webp",
+              "alt": "Riley sitting on red dirt in the Arizona sun, December 2026",
+              "width": 1200,
+              "height": 900
+            }
+          ]
         }
       ]
     }
