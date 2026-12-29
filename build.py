@@ -250,7 +250,7 @@ def render_listing(key, empty_message, kind):
 
 def render_form(animal, hint="Acreage, livestock you need protected, fencing, experience with guardian dogs or goats, timing", ask="Tell us about your place and what you need"):
     return f'''
-<form class="inquiry" action="https://formsubmit.co/{esc(SITE['email'])}" method="POST">
+<form class="inquiry" action="{esc(SITE['form_endpoint'])}" method="POST">
   <input type="hidden" name="_subject" value="Website inquiry: {esc(animal)}">
   <input type="hidden" name="_next" value="{esc(SITE['preview_url'] if SITE.get('preview') else SITE['url'])}{url('/thanks/')}">
   <input type="hidden" name="_template" value="table">
@@ -280,7 +280,7 @@ def render_gampr_application():
                 f'{" required" if req else ""} placeholder="{esc(hint)}"></textarea></label>')
     nxt = (SITE['preview_url'] if SITE.get('preview') else SITE['url']) + url('/thanks/')
     return f"""
-<form class="inquiry application" action="https://formsubmit.co/{esc(SITE['email'])}" method="POST">
+<form class="inquiry application" action="{esc(SITE['form_endpoint'])}" method="POST">
   <input type="hidden" name="_subject" value="Gampr puppy application">
   <input type="hidden" name="_next" value="{esc(nxt)}">
   <input type="hidden" name="_template" value="table">
