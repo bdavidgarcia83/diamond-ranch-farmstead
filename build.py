@@ -250,12 +250,13 @@ def render_listing(key, empty_message, kind):
 
 def render_form(animal, hint="Acreage, livestock you need protected, fencing, experience with guardian dogs or goats, timing", ask="Tell us about your place and what you need"):
     return f'''
-<form class="inquiry" action="{esc(SITE['form_endpoint'])}" method="POST">
-  <input type="hidden" name="_subject" value="Website inquiry: {esc(animal)}">
-  <input type="hidden" name="_next" value="{esc(SITE['preview_url'] if SITE.get('preview') else SITE['url'])}{url('/thanks/')}">
-  <input type="hidden" name="_template" value="table">
+<form class="inquiry" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="{esc(SITE['web3forms_access_key'])}">
+  <input type="hidden" name="from_name" value="Diamond Ranch Farmstead website">
+  <input type="hidden" name="subject" value="Website inquiry: {esc(animal)}">
+  <input type="hidden" name="redirect" value="{esc(SITE['preview_url'] if SITE.get('preview') else SITE['url'])}{url('/thanks/')}">
   <input type="hidden" name="Interested in" value="{esc(animal)}">
-  <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <input type="checkbox" name="botcheck" class="honey" style="display: none;" tabindex="-1" autocomplete="off" aria-hidden="true">
   <div class="field-row">
     <label>Your name<input name="Name" required autocomplete="name"></label>
     <label>Phone<input name="Phone" type="tel" autocomplete="tel"></label>
@@ -280,11 +281,12 @@ def render_gampr_application():
                 f'{" required" if req else ""} placeholder="{esc(hint)}"></textarea></label>')
     nxt = (SITE['preview_url'] if SITE.get('preview') else SITE['url']) + url('/thanks/')
     return f"""
-<form class="inquiry application" action="{esc(SITE['form_endpoint'])}" method="POST">
-  <input type="hidden" name="_subject" value="Gampr puppy application">
-  <input type="hidden" name="_next" value="{esc(nxt)}">
-  <input type="hidden" name="_template" value="table">
-  <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<form class="inquiry application" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="{esc(SITE['web3forms_access_key'])}">
+  <input type="hidden" name="from_name" value="Diamond Ranch Farmstead website">
+  <input type="hidden" name="subject" value="Gampr puppy application">
+  <input type="hidden" name="redirect" value="{esc(nxt)}">
+  <input type="checkbox" name="botcheck" class="honey" style="display: none;" tabindex="-1" autocomplete="off" aria-hidden="true">
   <p class="form-note">This is the same questionnaire we go through with every buyer. It takes about 10 minutes. We'll follow up by phone.</p>
 
   <fieldset><legend>1. About you</legend>
