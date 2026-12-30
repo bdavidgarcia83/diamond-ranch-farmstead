@@ -621,7 +621,7 @@ def litter_page(plan):
 <section class="band">
   <div class="planned"><div class="planned-pair">{pair[0]}<span class="planned-x" aria-hidden="true">×</span>{pair[1]}</div>
   <div class="planned-text"><dl class="litter-facts">{"".join(facts)}</dl>
-  <p>$3,200 with breeding rights, or $2,500 as a working guardian or companion. A $500 non-refundable deposit reserves a puppy once your application is approved. See our <a href="{url('/terms-conditions/')}">sales terms</a>.</p>
+  <p>$3,200 with breeding rights, or $2,700 as a working guardian or companion without breeding rights. A $500 non-refundable deposit reserves a puppy once your application is approved. See our <a href="{url('/terms-conditions/')}">sales terms</a>.</p>
   <p class="hero-actions"><a class="button" href="{url('/gampr-puppies/')}#apply">Apply for a puppy</a></p></div></div>
 </section>
 <section class="band">
